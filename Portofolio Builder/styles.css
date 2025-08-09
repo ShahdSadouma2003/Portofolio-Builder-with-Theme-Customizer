@@ -1,0 +1,162 @@
+:root {
+  --primary-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --accent-color: #8e44ad;
+  --light-bg: #f9f9f9;
+  --dark-bg: #1e1e2f;
+  --minimal-bg: #ffffff;
+  --border-radius: 12px;
+  --transition: all 0.3s ease-in-out;
+
+  --field-gap: 20px;
+  --field-padding: 10px;
+  --field-height: 40px;
+  --content-width: 400px;
+  --label-width: 100px;
+  --wide-element-width: 200px;
+}
+
+body {
+  font-family: var(--primary-font);
+  margin: 0;
+  padding: 40px 20px 100px;
+  background-color: var(--light-bg);
+  color: #333;
+  transition: var(--transition);
+  border: #000000 1px solid;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffffcc;
+  padding: 40px;
+  border-radius: var(--border-radius);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: var(--field-gap);
+  color: #711A75;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--field-gap);
+  margin-bottom: var(--field-gap);
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+input,
+textarea,
+select,
+button {
+  font-size: 1rem;
+  border-radius: var(--border-radius);
+  border: 1px solid #000000;
+  outline: none;
+  transition: var(--transition);
+}
+
+input,
+textarea {
+  width: 100%;
+  height: var(--field-height);
+  padding: var(--field-padding);
+  box-sizing: border-box;
+}
+
+#theme {
+  width: var(--wide-element-width);
+  height: var(--field-height);
+  text-align: center;
+}
+
+button {
+  width: var(--wide-element-width);
+  background-color: var(--accent-color);
+  color: white;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: var(--border-radius);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #732d91;
+}
+
+#preview {
+  padding: 25px;
+  border-radius: var(--border-radius);
+  margin-top: var(--field-gap);
+  border: 1px dashed #aaa;
+  text-align: center;
+}
+
+#previewPhoto {
+  max-width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  display: block;
+  object-fit: cover;
+}
+
+/* Export button centered and pushed further down */
+.export-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+/* THEME STYLES */
+.theme-light {
+  background-color: var(--light-bg);
+  color: #000;
+}
+
+.theme-dark {
+  background-color: #2E073F;
+  color: #000;
+}
+
+.theme-dark input,
+.theme-dark textarea,
+.theme-dark select {
+  background-color: #EBD3F8;
+  color: #000;
+  border: 1px solid #2E073F;
+}
+
+.theme-dark button {
+  background-color: #e8e8e8;
+  color: #000;
+  border: 1px solid #000;
+}
+
+.theme-minimal {
+  background-color: var(--minimal-bg);
+  color: #444;
+}
+
+.theme-minimal input,
+.theme-minimal textarea,
+.theme-minimal select,
+.theme-minimal button {
+  background-color: #fefefe;
+  border: 1px solid #ddd;
+  color: #222;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden; /* 🚫 disable scrolling initially */
+}
